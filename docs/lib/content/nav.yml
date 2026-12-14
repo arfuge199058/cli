@@ -1,89 +1,89 @@
-# This is the navigation for the documentation pages; it is not used
-# directly within the CLI documentation.  Instead, it will be used
-# for the https://docs.npmjs.com/ site.
+# 这是文档页面的导航；它不被使用
+#直接在CLI文档中使用。相反，它将被用于
+# 用于 https://docs.npmjs.com/ 网站。
 
-- title: CLI Commands
-  shortName: Commands
-  url: /commands
-  children:
-  - title: npm
-    url: /commands/npm
-    description: javascript package manager
-  - title: npm access
-    url: /commands/npm-access
-    description: Set access level on published packages
-  - title: npm approve-scripts
-    url: /commands/npm-approve-scripts
-    description: Approve install scripts for specific dependencies
-  - title: npm audit
-    url: /commands/npm-audit
-    description: Run a security audit
-  - title: npm bugs
-    url: /commands/npm-bugs
-    description: Report bugs for a package in a web browser
-  - title: npm cache
-    url: /commands/npm-cache
-    description: Manipulates packages cache
-  - title: npm ci
-    url: /commands/npm-ci
-    description: Clean install a project
-  - title: npm completion
-    url: /commands/npm-completion
-    description: Tab Completion for npm
-  - title: npm config
-    url: /commands/npm-config
-    description: Manage the npm configuration files
-  - title: npm dedupe
-    url: /commands/npm-dedupe
-    description: Reduce duplication in the package tree
-  - title: npm deny-scripts
-    url: /commands/npm-deny-scripts
-    description: Deny install scripts for specific dependencies
-  - title: npm deprecate
-    url: /commands/npm-deprecate
-    description: Deprecate a version of a package
-  - title: npm diff
-    url: /commands/npm-diff
-    description: The registry diff command
-  - title: npm dist-tag
-    url: /commands/npm-dist-tag
-    description: Modify package distribution tags
-  - title: npm docs
-    url: /commands/npm-docs
-    description: Open documentation for a package in a web browser
-  - title: npm doctor
-    url: /commands/npm-doctor
-    description: Check the health of your npm environment
-  - title: npm edit
-    url: /commands/npm-edit
-    description: Edit an installed package
-  - title: npm exec
-    url: /commands/npm-exec
+-标题:CLI命令title: CLI命令
+短名: 命令
+  url: /命令
+孩子们:
+  - 标题: npm
+url: /命令/npm
+描述: JavaScript包管理器
+  - 标题: npm访问
+url: /命令/npm-access
+描述: 设置已发布的包的访问级别
+  - 标题: Npm批准脚本
+url: /命令/npm-批准脚本
+描述: 批准特定依赖项的安装脚本
+  - 标题: npm审计
+url: /命令/npm-审计
+描述: 运行安全审计
+  - 标题: NPM漏洞
+url: /命令/npm-bug
+描述: 在Web浏览器中报告包的错误
+  - 标题: npm缓存
+url: /命令/npm-缓存
+描述: 操纵包缓存
+  - 标题: npm ci
+url: /命令/npm-ci
+描述: 清洁安装项目
+  - 标题: npm完成
+url: /命令/npm-完成
+描述: npm的选项卡完成情况
+  - 标题: Npm配置
+url:/命令/npm-config: /命令/npm-config
+描述:管理npm配置文件: 管理npm配置文件
+- 标题：新项目删除标题: npm dedupe
+url:/命令/npm-dedupe
+描述:减少包树中的重复
+- 标题:npm 否认脚本
+url:/命令/npm-deny-脚本
+描述:拒绝为特定依赖项安装脚本
+- 标题:npm deprecate
+url:/命令/npm-deprecate
+描述:推迟一个包的版本
+- 标题：国家总理差异
+url:/命令/npm-diff
+描述：注册表差异命令
+- 标题：npm dist-tag
+url:/命令/npm-dist-tag
+描述:修改包分发标签
+  - 标题：npm 文档
+url:/命令/npm-docs
+描述:在Web浏览器中打开包文档
+- 标题:npm医生
+url:/命令/npm-doctor
+描述:检查您的npm环境的健康状况
+- 标题:npm编辑
+url:/命令/npm-edit
+描述:编辑已安装的包
+- 标题:npm exec
+url:/命令/npm-exec
     description: Run a command from a local or remote npm package
   - title: npm explain
     url: /commands/npm-explain
-    description: Explain installed packages
-  - title: npm explore
-    url: /commands/npm-explore
-    description: Browse an installed package
-  - title: npm find-dupes
-    url: /commands/npm-find-dupes
-    description: Find duplication in the package tree
-  - title: npm fund
-    url: /commands/npm-fund
-    description: Retrieve funding information
-  - title: npm get
-    url: /commands/npm-get
-    description: Get a value from the npm configuration
-  - title: npm help
-    url: /commands/npm-help
-    description: Get help on npm
-  - title: npm help-search
-    url: /commands/npm-help-search
-    description: Search npm help documentation
-  - title: npm init
-    url: /commands/npm-init
-    description: Create a package.json file
+描述:解释已安装的包
+- 标题:npm探索
+url:/命令/npm-explore
+描述:浏览已安装的包
+- 标题:npm find-dupes
+url:/命令/npm-find-dupe
+描述:在包树中查找重复
+- 标题:npm基金
+url:/命令/npm-fund
+描述:检索资金信息
+- 标题:npm get
+url:/命令/npm-get
+描述:从npm配置中获取一个值
+- 标题:npm帮助
+url:/命令/npm-help
+描述:在npm上获取帮助
+- 标题:npm 帮助搜索
+url:/命令/npm-帮助搜索
+描述:搜索npm帮助文档
+  - 标题：npm 初始化
+url:/命令/npm-init
+描述:创建一个package.json文件
   - title: npm install
     url: /commands/npm-install
     description: Install a package
